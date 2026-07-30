@@ -76,27 +76,12 @@ const ro = new IntersectionObserver((entries)=>{
 },{threshold: 0.14});
 document.querySelectorAll('.reveal, .card, .faq').forEach(el=>ro.observe(el));
 
-// Counters
-function animateCount(el){
-  const target = +el.dataset.count;
-  const dur = 1400; let start=null;
-  function step(ts){ if(!start) start=ts; const p=Math.min((ts-start)/dur,1); el.textContent = Math.floor(target*p).toLocaleString(); if(p<1) requestAnimationFrame(step); }
-  requestAnimationFrame(step);
-}
-const stats = document.querySelectorAll('.num');
-const so = new IntersectionObserver((ents)=>{
-  ents.forEach(ent=>{
-    if(ent.isIntersecting){ animateCount(ent.target); so.unobserve(ent.target); }
-  });
-},{threshold: 0.6});
-stats.forEach(el=>so.observe(el));
-
 // Typewriter rotating headlines
 const lines = [
-  'Trade smarter. <span class="accent">Profit faster.</span>',
-  'Find flips with <span class="accent">Smart Movers.</span>',
-  'Track coins with <span class="accent">Portfolio P&amp;L.</span>',
-  'Snipe deals with <span class="accent">Live Console Prices.</span>'
+  'AI trading, built for <span class="accent">FC27.</span>',
+  'Predict prices before <span class="accent">the market moves.</span>',
+  'Smarter flips with <span class="accent">FUT Trader Hub AI.</span>',
+  'The FC27 Ultimate Team <span class="accent">trading assistant.</span>'
 ];
 const tw = document.getElementById('typewriter');
 let li=0, ci=0, erasing=false;
@@ -118,16 +103,3 @@ typeLoop();
 
 // Year
 document.getElementById('year').textContent = new Date().getFullYear();
-
-// Pricing toggle
-const toggle = document.getElementById('yearlyToggle');
-if (toggle){
-  toggle.addEventListener('change', ()=>{
-    document.querySelectorAll('.amount').forEach(el=>{
-      const m = el.getAttribute('data-monthly');
-      const y = el.getAttribute('data-yearly');
-      el.textContent = (toggle.checked ? y : m);
-    });
-    document.querySelectorAll('.per').forEach(el=> el.textContent = toggle.checked ? '/mo (billed yearly)' : '/mo');
-  });
-}
