@@ -7,7 +7,7 @@
   <meta name="description" content="FUT Trader Hub is rebuilding as an AI-powered trading assistant for EA Sports FC 27 Ultimate Team. Smarter price predictions, snipes, and flips — launching for FC27.">
   <meta name="keywords" content="FC27, EA Sports FC 27, FC27 Ultimate Team, FUT 27, FIFA 27, FUT trading, FUT trading AI, FC27 market, FC27 price predictions">
   <link rel="canonical" href="https://fc27.co.uk/">
-  <meta name="theme-color" content="#0c111f">
+  <meta name="theme-color" content="#08090a">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="css/site.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <script type="application/ld+json">
   {
@@ -39,148 +39,183 @@
   </script>
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="gridlines" aria-hidden="true"></div>
+
   <!-- Nav -->
   <header class="nav">
     <a href="#top" class="brand">
-      <img src="assets/logo.png" alt="FUT Trader Hub logo" class="logo-img" width="28" height="28" />
-      <span>FUT Trader Hub</span>
+      <span class="mark">FT</span>
+      <span class="word">FUT Trader <b>Hub</b></span>
     </a>
     <nav class="links">
-      <a href="#coming">What's coming</a>
+      <a href="#build">Build log</a>
+      <a href="#coming">Roadmap</a>
       <a href="#faq">FAQ</a>
-      <a href="https://discord.gg/XcknC4RJue" class="btn discord" target="_blank" rel="noopener">Join Discord</a>
+      <a href="https://discord.gg/XcknC4RJue" class="btn solid nav-cta" target="_blank" rel="noopener">Join Discord</a>
     </nav>
   </header>
 
   <!-- HERO -->
   <section class="hero" id="top">
-    <canvas id="mesh" class="mesh" aria-hidden="true"></canvas>
-    <canvas id="particles" class="particles" aria-hidden="true"></canvas>
-    <div class="blob b1"></div>
-    <div class="blob b2"></div>
-    <div class="blob b3"></div>
-
-    <div class="hero-inner solo">
-      <div class="copy">
-        <p class="kicker">Coming soon for EA Sports FC 27</p>
-        <h1 class="title">
-          <span id="typewriter" class="typewriter" aria-label="Animated headline"></span>
-        </h1>
-        <p class="lead">FUT Trader Hub is being rebuilt from the ground up as an AI trading assistant for FC27 Ultimate Team — smarter price predictions, snipes, and flip alerts, ready for launch.</p>
-
-        <div class="cta-row" id="cta">
-          <a class="btn discord" target="_blank" rel="noopener" href="https://discord.gg/XcknC4RJue">Join Discord for launch updates</a>
-        </div>
-
-        <div class="badges">
-          <span>🤖 AI price predictions</span>
-          <span>🎮 FC27 Ultimate Team</span>
-          <span>🚀 Launching soon</span>
-        </div>
+    <div class="hero-inner">
+      <div class="status-line mono">
+        <span class="dot"></span>
+        <span id="status" class="txt">BUILDING FOR FC27</span>
       </div>
-    </div>
 
-    <!-- Trust marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="track">
-        <span>EA Sports FC 27</span>
-        <span>FUT 27 Trading AI</span>
-        <span>Smart Price Predictions</span>
-        <span>Snipe &amp; Flip Alerts</span>
-        <span>Console &amp; PC Markets</span>
-        <span>Discord Community</span>
-      </div>
-      <div class="track clone">
-        <span>EA Sports FC 27</span>
-        <span>FUT 27 Trading AI</span>
-        <span>Smart Price Predictions</span>
-        <span>Snipe &amp; Flip Alerts</span>
-        <span>Console &amp; PC Markets</span>
-        <span>Discord Community</span>
+      <h1 class="title">
+        AI trading<br>
+        for <span class="accent">FC27</span> <span class="outline">Ultimate Team</span>
+      </h1>
+
+      <p class="lead">FUT Trader Hub is being rebuilt from the ground up — an AI trading assistant for EA Sports FC 27 Ultimate Team. Price predictions, smart snipes, and flip alerts, built for launch.</p>
+
+      <div class="cta-row">
+        <a class="btn solid" target="_blank" rel="noopener" href="https://discord.gg/XcknC4RJue">Join Discord for launch access</a>
+        <a class="btn outline" href="#coming">See what's coming</a>
       </div>
     </div>
   </section>
 
+  <!-- Ticker -->
+  <div class="ticker" aria-hidden="true">
+    <div class="track mono">
+      <span>FC27 ULTIMATE TEAM — <b>COMING SOON</b></span>
+      <span>AI PRICE ENGINE — <b>IN TRAINING</b></span>
+      <span>SNIPE &amp; FLIP ALERTS — <b>IN DEVELOPMENT</b></span>
+      <span>DISCORD COMMUNITY — <b>LIVE NOW</b></span>
+      <span>CONSOLE &amp; PC MARKETS — <b>PLANNED</b></span>
+    </div>
+    <div class="track clone mono">
+      <span>FC27 ULTIMATE TEAM — <b>COMING SOON</b></span>
+      <span>AI PRICE ENGINE — <b>IN TRAINING</b></span>
+      <span>SNIPE &amp; FLIP ALERTS — <b>IN DEVELOPMENT</b></span>
+      <span>DISCORD COMMUNITY — <b>LIVE NOW</b></span>
+      <span>CONSOLE &amp; PC MARKETS — <b>PLANNED</b></span>
+    </div>
+  </div>
+
   <!-- What's coming -->
-  <section id="coming" class="section features">
+  <section id="coming" class="section">
     <header class="sect-head">
-      <h2>What we're building for <span class="accent">FC27</span></h2>
+      <p class="eyebrow">// Roadmap</p>
+      <h2>What we're building</h2>
       <p class="muted">A full rebuild of FUT Trader Hub, powered by AI, timed for the FC27 Ultimate Team market.</p>
     </header>
 
-    <div class="grid">
-      <article class="card reveal hoverlift">
-        <div class="icon">🤖</div>
-        <h3>AI Price Predictions</h3>
-        <p>Machine-learning models trained on the FC27 market to forecast price moves before they happen.</p>
-      </article>
-      <article class="card reveal hoverlift">
-        <div class="icon">🧠</div>
-        <h3>Smart Movers</h3>
-        <p>Surface players diverging between short and long-term trends — built for flips and snipes.</p>
-      </article>
-      <article class="card reveal hoverlift">
-        <div class="icon">🔍</div>
-        <h3>Watchlists</h3>
-        <p>Track your targets and get notified the moment the market moves in your favour.</p>
-      </article>
-      <article class="card reveal hoverlift">
-        <div class="icon">🧮</div>
-        <h3>EA Tax &amp; Profit</h3>
-        <p>Automatic tax and net profit calculations on every trade, with ROI summaries.</p>
-      </article>
-      <article class="card reveal hoverlift">
-        <div class="icon">🔔</div>
-        <h3>Discord Alerts</h3>
-        <p>Price spikes, falls, and portfolio milestones posted straight to your server.</p>
-      </article>
-      <article class="card reveal hoverlift">
-        <div class="icon">🧩</div>
-        <h3>Chrome Companion</h3>
-        <p>Track sold listings, auto-log trades, and sync instantly with the web app.</p>
-      </article>
+    <div class="feature-list">
+      <div class="feature-row reveal">
+        <span class="num">01</span>
+        <div>
+          <h3>AI price predictions</h3>
+          <p>Machine-learning models trained on the FC27 market, forecasting price moves before they happen.</p>
+        </div>
+        <span class="tag">In training</span>
+      </div>
+      <div class="feature-row reveal">
+        <span class="num">02</span>
+        <div>
+          <h3>Smart movers</h3>
+          <p>Surface players diverging between short and long-term trends — built for flips and snipes.</p>
+        </div>
+        <span class="tag">In development</span>
+      </div>
+      <div class="feature-row reveal">
+        <span class="num">03</span>
+        <div>
+          <h3>Watchlists</h3>
+          <p>Track your targets and get notified the moment the market moves in your favour.</p>
+        </div>
+        <span class="tag">Planned</span>
+      </div>
+      <div class="feature-row reveal">
+        <span class="num">04</span>
+        <div>
+          <h3>EA tax &amp; profit</h3>
+          <p>Automatic tax and net profit calculations on every trade, with ROI summaries.</p>
+        </div>
+        <span class="tag">Planned</span>
+      </div>
+      <div class="feature-row reveal">
+        <span class="num">05</span>
+        <div>
+          <h3>Discord alerts</h3>
+          <p>Price spikes, falls, and portfolio milestones posted straight to your server.</p>
+        </div>
+        <span class="tag">In development</span>
+      </div>
+      <div class="feature-row reveal">
+        <span class="num">06</span>
+        <div>
+          <h3>Chrome companion</h3>
+          <p>Track sold listings, auto-log trades, and sync instantly with the web app.</p>
+        </div>
+        <span class="tag">Planned</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Build log -->
+  <section id="build" class="section alt">
+    <header class="sect-head">
+      <p class="eyebrow">// Build log</p>
+      <h2>Under construction</h2>
+      <p class="muted">A rough look at what's actively being worked on ahead of launch.</p>
+    </header>
+
+    <div class="log-panel">
+      <div class="bar"><span></span><span></span><span></span></div>
+      <div class="log-line"><span class="p">$</span> <span class="fg">fut-trader-hub build --target fc27</span></div>
+      <div class="log-line"><span class="ok">✓</span> Ingesting FC27 Ultimate Team market data</div>
+      <div class="log-line"><span class="ok">✓</span> Training AI price prediction model</div>
+      <div class="log-line"><span class="ok">✓</span> Wiring Discord alert pipeline</div>
+      <div class="log-line">… Building watchlist &amp; refresh engine<span class="caret"></span></div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="section alt">
+  <section id="faq" class="section">
     <header class="sect-head">
-      <h2>FAQ</h2>
+      <p class="eyebrow">// FAQ</p>
+      <h2>Questions</h2>
     </header>
-    <details class="faq reveal">
-      <summary>When is FUT Trader Hub launching for FC27?</summary>
-      <p>We're building the AI trading tools now and aiming to launch alongside the FC27 Ultimate Team market. Join our Discord for the exact date and early access.</p>
-    </details>
-    <details class="faq reveal">
-      <summary>Will this work for console and PC?</summary>
-      <p>Yes — console (PS &amp; Xbox) is first-class, with PC market support planned too.</p>
-    </details>
-    <details class="faq reveal">
-      <summary>What happened to the old FUT Trader Hub?</summary>
-      <p>We're rebuilding it from scratch with AI-driven price predictions and a sharper focus on the FC27 market. The new version isn't live yet — watch this space.</p>
-    </details>
-    <details class="faq reveal">
-      <summary>How do I get notified when it launches?</summary>
-      <p>Join our Discord community — that's where all launch updates and early access invites will be posted first.</p>
-    </details>
+    <div class="faq-list">
+      <details class="faq reveal">
+        <summary>When is FUT Trader Hub launching for FC27?</summary>
+        <p>We're building the AI trading tools now and aiming to launch alongside the FC27 Ultimate Team market. Join our Discord for the exact date and early access.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>Will this work for console and PC?</summary>
+        <p>Yes — console (PS &amp; Xbox) is first-class, with PC market support planned too.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>What happened to the old FUT Trader Hub?</summary>
+        <p>We're rebuilding it from scratch with AI-driven price predictions and a sharper focus on the FC27 market. The new version isn't live yet — watch this space.</p>
+      </details>
+      <details class="faq reveal">
+        <summary>How do I get notified when it launches?</summary>
+        <p>Join our Discord community — that's where all launch updates and early access invites will be posted first.</p>
+      </details>
+    </div>
   </section>
 
   <!-- Final CTA -->
-  <section class="section cta">
-    <h2>Get ready for FC27 Ultimate Team trading, powered by AI.</h2>
+  <section class="cta-block">
+    <h2>Get ready for FC27 trading,<br>powered by <span class="accent">AI</span>.</h2>
     <div class="cta-row">
-      <a class="btn discord" target="_blank" rel="noopener" href="https://discord.gg/XcknC4RJue">Join Discord for launch updates</a>
+      <a class="btn solid" target="_blank" rel="noopener" href="https://discord.gg/XcknC4RJue">Join Discord for launch updates</a>
     </div>
   </section>
 
-  <!-- Footer with logo -->
+  <!-- Footer -->
   <footer class="footer">
     <div class="footer-left">
-      <img src="assets/logo.png" alt="FUT Trader Hub logo" class="logo-img" width="24" height="24" />
-      <p class="muted">© <span id="year"></span> FUT Trader Hub</p>
+      <span class="mark">FT</span>
+      <span>© <span id="year"></span> FUT Trader Hub</span>
     </div>
     <nav class="links small">
-      <a href="#coming">What's coming</a>
+      <a href="#coming">Roadmap</a>
       <a href="#faq">FAQ</a>
       <a href="https://discord.gg/XcknC4RJue" target="_blank" rel="noopener">Discord</a>
     </nav>
